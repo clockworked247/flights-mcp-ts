@@ -4,6 +4,10 @@ A TypeScript implementation of a flight & Stay search MCP server that uses the D
 
 [![smithery badge](https://smithery.ai/badge/@clockworked247/flights-mcp-ts)](https://smithery.ai/server/@clockworked247/flights-mcp-ts)
 
+<a href="https://glama.ai/mcp/servers/@clockworked247/flights-mcp-ts">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@clockworked247/flights-mcp-ts/badge" alt="Flight + Stay Search MCP server" />
+</a>
+
 ## Features
 
 - Search for one-way, round-trip, and multi-city flights
